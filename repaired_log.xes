@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<log xes.version="1849-2016" xes.features="nested-attributes" xmlns="http://www.xes-standard.org/">
+	<trace>
+		<string key="concept:name" value="Case1" />
+		<event>
+			<string key="concept:name" value="start" />
+			<date key="time:timestamp" value="2023-01-01T09:00:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="place_order" />
+			<date key="time:timestamp" value="2023-01-01T09:01:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="validate" />
+			<date key="time:timestamp" value="2023-01-01T09:01:01+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="pay" />
+			<date key="time:timestamp" value="2023-01-01T09:05:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="ship" />
+			<date key="time:timestamp" value="2023-01-01T09:30:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="end" />
+			<date key="time:timestamp" value="2023-01-01T09:31:00+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="Case2" />
+		<event>
+			<string key="concept:name" value="start" />
+			<date key="time:timestamp" value="2023-01-02T10:00:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="place_order" />
+			<date key="time:timestamp" value="2023-01-02T10:02:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="validate" />
+			<date key="time:timestamp" value="2023-01-02T10:03:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="pay" />
+			<date key="time:timestamp" value="2023-01-02T10:03:01+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="ship" />
+			<date key="time:timestamp" value="2023-01-02T10:35:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="end" />
+			<date key="time:timestamp" value="2023-01-02T10:36:00+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="Case3" />
+		<event>
+			<string key="concept:name" value="start" />
+			<date key="time:timestamp" value="2023-01-03T08:00:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="place_order" />
+			<date key="time:timestamp" value="2023-01-03T08:01:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="validate" />
+			<date key="time:timestamp" value="2023-01-03T08:02:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="pay" />
+			<date key="time:timestamp" value="2023-01-03T08:05:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="ship" />
+			<date key="time:timestamp" value="2023-01-03T08:30:00+00:00" />
+		</event>
+		<event>
+			<string key="concept:name" value="end" />
+			<date key="time:timestamp" value="2023-01-03T08:31:00+00:00" />
+		</event>
+	</trace>
+</log>
